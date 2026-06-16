@@ -1,0 +1,1 @@
+irm "https://raw.githubusercontent.com/joselucasdavidoliva-sudo/WinCare/main/install.ps1" | iex
